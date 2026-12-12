@@ -12,9 +12,27 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const title = "Mikael Vieira Magalhães | Desenvolvedor Backend";
+const description =
+  "Desenvolvedor backend: PHP, Moodle (plugins e web services), Node.js e Python. APIs REST, integrações e otimização de banco de dados.";
+
 export const metadata: Metadata = {
-  title: "Mikael Vieira Magalhães | Backend Developer",
-  description: "Portfólio de Mikael Vieira Magalhães — APIs REST, automação, integrações e IA.",
+  metadataBase: new URL("https://portfolio-mikael-nu.vercel.app"),
+  title,
+  description,
+  openGraph: {
+    title,
+    description,
+    url: "/",
+    siteName: "mikael.dev",
+    locale: "pt_BR",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+  },
 };
 
 export default function RootLayout({
@@ -24,8 +42,8 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      lang="pt-BR"
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased scroll-smooth`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
