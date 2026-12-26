@@ -13,6 +13,18 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    slug: "distributed-wagering-processor",
+    title: "Distributed Wagering Processor",
+    description: {
+      pt: "Desafio técnico: processador distribuído de transações de apostas (BET, WIN, REFUND, ROLLBACK) com idempotência persistente, ledger imutável, inbox/outbox transacional, filas SQS FIFO com DLQ e testes de concorrência entre instâncias.",
+      en: "Technical challenge: distributed wagering transaction processor (BET, WIN, REFUND, ROLLBACK) with persistent idempotency, immutable ledger, transactional inbox/outbox, SQS FIFO queues with DLQ and multi-instance concurrency tests.",
+    },
+    techs: ["TypeScript", "NestJS", "Bun", "PostgreSQL", "MikroORM", "AWS SQS", "Docker"],
+    githubUrl: "https://github.com/MikaelMagal/Distributed-Wagering-Processor",
+    status: "concluido",
+    featured: true,
+  },
+  {
     slug: "gas-delivery",
     title: "Gas Delivery API",
     description: {
